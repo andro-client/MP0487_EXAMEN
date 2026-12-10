@@ -1,7 +1,8 @@
 /// App constants for hardcoded strings and values
 class AppConstants {
   // ===== Welcome & Main Menu Messages =====
-  static const String welcomeMessage = '☕ === Welcome to CafeFlow - Cafe Shop Management System === ☕';
+  static const String welcomeMessage =
+      '☕ === Welcome to CafeFlow - Cafe Shop Management System === ☕';
   static const String mainMenuTitle = '--- MAIN MENU ---';
   static const String menuOption1 = '1. Manage Menu Items & Inventory';
   static const String menuOption2 = '2. Create New Order';
@@ -13,16 +14,20 @@ class AppConstants {
 
   // ===== Product & Inventory Messages =====
   static const String productsTitle = '--- Menu Items & Inventory ---';
-  static const String productsSeparator = '============================================================';
+  static const String productsSeparator =
+      '============================================================';
   static const String noProductsMessage = '(No menu items available)';
   static const String enterProductNamePrompt = 'Enter menu item name: ';
   static const String enterProductPricePrompt = 'Enter item price (\$): ';
-  static const String enterProductQuantityPrompt = 'Enter initial quantity in stock: ';
-  static const String enterProductCategoryPrompt = 'Enter item category (e.g., Coffee, Pastry, Sandwich): ';
+  static const String enterProductQuantityPrompt =
+      'Enter initial quantity in stock: ';
+  static const String enterProductCategoryPrompt =
+      'Enter item category (e.g., Coffee, Pastry, Sandwich): ';
 
   // ===== Orders Messages =====
   static const String ordersTitle = '--- Customer Orders ---';
-  static const String ordersSeparator = '============================================================';
+  static const String ordersSeparator =
+      '============================================================';
   static const String noOrdersMessage = '(No orders placed)';
   static const String enterCustomerNamePrompt = 'Enter customer name: ';
   static const String enterCustomerPhonePrompt = 'Enter customer phone: ';
@@ -31,7 +36,8 @@ class AppConstants {
 
   // ===== Customers Messages =====
   static const String customersTitle = '--- Customer List ---';
-  static const String customersSeparator = '============================================================';
+  static const String customersSeparator =
+      '============================================================';
   static const String noCustomersMessage = '(No customers registered)';
 
   // ===== Sales Report Messages =====
@@ -41,14 +47,22 @@ class AppConstants {
   static const String averageOrderValueLabel = 'Average Order Value: ';
 
   // ===== Success & Error Messages =====
-  static const String productCreatedSuccess = '--> [Success] Menu item created with ID: {0}';
-  static const String orderCreatedSuccess = '--> [Success] Order placed successfully!';
-  static const String customerAddedSuccess = '--> [Success] Customer registered with ID: {0}';
-  static const String insufficientStockError = '--> [Error] Insufficient stock for this item.';
-  static const String invalidProductIdError = '--> [Error] Invalid Menu Item ID. Please try again.';
-  static const String invalidCustomerIdError = '--> [Error] Invalid Customer ID. Please try again.';
-  static const String invalidMenuChoiceError = '--> [Error] Invalid choice. Please enter a number between 1 and 6.';
-  static const String sessionExitMessage = '\nThank you for visiting CafeFlow. See you soon! ☕';
+  static const String productCreatedSuccess =
+      '--> [Success] Menu item created with ID: {0}';
+  static const String orderCreatedSuccess =
+      '--> [Success] Order placed successfully!';
+  static const String customerAddedSuccess =
+      '--> [Success] Customer registered with ID: {0}';
+  static const String insufficientStockError =
+      '--> [Error] Insufficient stock for this item.';
+  static const String invalidProductIdError =
+      '--> [Error] Invalid Menu Item ID. Please try again.';
+  static const String invalidCustomerIdError =
+      '--> [Error] Invalid Customer ID. Please try again.';
+  static const String invalidMenuChoiceError =
+      '--> [Error] Invalid choice. Please enter a number between 1 and 6.';
+  static const String sessionExitMessage =
+      '\nThank you for visiting CafeFlow. See you soon! ☕';
 
   // ===== Default Cafe Menu Items =====
   static const int defaultProduct1Id = 101;
