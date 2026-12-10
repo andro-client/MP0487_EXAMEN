@@ -184,6 +184,7 @@ double calculateTotalRevenue(List<Order> orders) {
   return total;
 }
 
+//.
 /// Calculates average order value
 ///
 /// [orders] The list of all orders
