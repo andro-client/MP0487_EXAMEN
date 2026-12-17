@@ -2,7 +2,6 @@ import 'dart:io';
 
 import 'package:bank_app/src/constants.dart';
 import 'package:bank_app/src/internal.dart';
-
 void main() {
   final accounts = <BankAccount>[
     BankAccount(
@@ -17,14 +16,13 @@ void main() {
       accountNumber: '10010002',
       ownerName: 'Sam Rivera',
       email: 'sam@example.com',
-      accountType: 'Savings',
+      accountType: 'Savings', /
       balance: 4800.50,
       openedAt: DateTime(2024, 2, 8),
     ),
   ];
   var nextAccountNumber = 10010003;
   var isRunning = true;
-
   print(AppConstants.welcomeMessage);
   while (isRunning) {
     print('\n${AppConstants.mainMenuTitle}');
