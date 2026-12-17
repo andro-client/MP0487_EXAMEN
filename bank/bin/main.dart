@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:bank_app/src/constants.dart';
 import 'package:bank_app/src/internal.dart';
+
 void main() {
   final accounts = <BankAccount>[
     BankAccount(
@@ -16,13 +17,14 @@ void main() {
       accountNumber: '10010002',
       ownerName: 'Sam Rivera',
       email: 'sam@example.com',
-      accountType: 'Savings', /
+      accountType: 'Savings',
       balance: 4800.50,
       openedAt: DateTime(2024, 2, 8),
     ),
   ];
   var nextAccountNumber = 10010003;
   var isRunning = true;
+
   print(AppConstants.welcomeMessage);
   while (isRunning) {
     print('\n${AppConstants.mainMenuTitle}');
@@ -100,7 +102,9 @@ int openAccount(List<BankAccount> accounts, int nextAccountNumber) {
     balance: 0.0,
   );
   accounts.add(account);
-  print('${AppConstants.accountCreatedMessage} Number: ${account.accountNumber}');
+  print(
+    '${AppConstants.accountCreatedMessage} Number: ${account.accountNumber}',
+  );
   return nextAccountNumber + 1;
 }
 
@@ -120,7 +124,9 @@ void showAccountData(List<BankAccount> accounts) {
 void showBalance(List<BankAccount> accounts) {
   final account = promptForAccount(accounts);
   if (account != null) {
-    print('Balance for ${account.accountNumber}: ${formatCurrency(account.balance)}');
+    print(
+      'Balance for ${account.accountNumber}: ${formatCurrency(account.balance)}',
+    );
   }
 }
 
@@ -139,14 +145,18 @@ void processTransaction(List<BankAccount> accounts, {required bool isDeposit}) {
     return;
   }
 
-  final completed = isDeposit ? account.deposit(amount) : account.withdraw(amount);
+  final completed = isDeposit
+      ? account.deposit(amount)
+      : account.withdraw(amount);
   if (!completed) {
     print(AppConstants.insufficientFundsMessage);
     return;
   }
-  print(isDeposit
-      ? AppConstants.depositSuccessMessage
-      : AppConstants.withdrawalSuccessMessage);
+  print(
+    isDeposit
+        ? AppConstants.depositSuccessMessage
+        : AppConstants.withdrawalSuccessMessage,
+  );
   print('New balance: ${formatCurrency(account.balance)}');
 }
 
@@ -158,7 +168,9 @@ void closeAccount(List<BankAccount> accounts) {
     return;
   }
   if (account.balance != 0) {
-    print('Transfer or withdraw the remaining balance before closing this account.');
+    print(
+      'Transfer or withdraw the remaining balance before closing this account.',
+    );
     return;
   }
   account.close();
